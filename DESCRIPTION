@@ -17,6 +17,7 @@ Description: The package contains R-functions to perform the methods in
         Kovac, A. (2006) Extensions of smoothing via taut strings
         Davies, P. L. (1995) Data features. Statistica Neerlandica
         49,185-245.
+Imports: graphics, stats
 License: GPL (>= 2)
 Copyright: Copyright (C) 2006 University of Duisburg-Essen, Essen,
         Germany, University of Bristol, Bristol, United Kingdom

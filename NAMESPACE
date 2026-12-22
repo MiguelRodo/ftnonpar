@@ -1,6 +1,5 @@
-# Remove the previous line if you edit this file
-
-# Export all names
 exportPattern(".")
+importFrom(graphics, hist, lines, par, points)
+importFrom(stats, approx, dnorm, fft, isoreg, mad, median, pnorm, rnorm)
 useDynLib(ftnonpar)
 
