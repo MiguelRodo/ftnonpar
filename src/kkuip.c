@@ -1,7 +1,10 @@
 #include "math.h"
 #include "stdlib.h"
 
-void easymax(),difficultmax(),kkuip();
+void easymax(double *x, int *n, int left, int right,
+             int *erga, int *ergb, double *ergmax);
+void difficultmax(double *x, int *n, int left, int right,
+                  int *erga, int *ergb, double *ergmax);
 
 void kkuip(double *x, int *n, int *kmax, double *norm, int *a, int *b)
   {

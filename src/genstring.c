@@ -2,8 +2,10 @@
 #include "stdlib.h"
 #include "stdio.h"
 #include <R_ext/Utils.h>
-     
-void R_CheckUserInterrupt(void),fastrank(),sortx();
+
+void sortx(double *x, double *sortedx, int *n, int *logn);
+void fastrank(double *sortedx, int *n, int *logn, int *actxrank,
+              int *left, int *right, int *zwpo, double *result);
 
 int dcomp(double *a, double *b)
   {
@@ -122,7 +124,7 @@ return(out);
 void genstring(double *y, int *n, double *lambda, double *beta, int *method, double *eps, int *kext)
   {
   int *Lowerleft, *Lowerright, *Upperleft, *Upperright, logn=ceil(log((double)(*n))/log(2.0))+1.0,*zwpo;
-  double *lhat, *uhat, *L, *U,genM(),*sortedx;
+  double *lhat, *uhat, *L, *U, *sortedx;
   int a,b,c,K,i,j,lastsign=0;
 
   Lowerleft = malloc(*n*sizeof(int));
